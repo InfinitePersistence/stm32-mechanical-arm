@@ -1,0 +1,14 @@
+
+
+
+AT+VERSION
+AT+NAME
+AT+BAUD
+AT+DEFAULT
+
+AT+RESET
+
+
+
+
+1

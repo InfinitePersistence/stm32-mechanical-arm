@@ -1,0 +1,28 @@
+# Keil
+*.uvguix.*
+*.uvoptx
+*.bak
+*.dep
+*.plg
+*.opt
+*.htm
+
+# Build output
+Objects/
+Listings/
+Debug/
+Release/
+*.o
+*.d
+*.crf
+*.axf
+*.map
+*.hex
+*.bin
+
+# Logs / temp
+*.log
+
+# OS
+Thumbs.db
+.DS_Store
